@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Scan outputs
+reports/
+report*.html
+report*.json
+results*.json
+*.html.bak
+out.json
+out.html
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

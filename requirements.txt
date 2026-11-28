@@ -1,0 +1,2 @@
+# SSL-INSPECTOR runtime dependency (everything else is Python standard library)
+cryptography>=42.0.0,<52.0.0
