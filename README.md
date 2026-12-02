@@ -19,13 +19,11 @@
 ![Version](https://img.shields.io/badge/version-4.0.4-orange)
 ![Role](https://img.shields.io/badge/Cyber%20Security%20Expert%20%26%20Bug%20Hunter-red)
 [![GitHub](https://img.shields.io/badge/GitHub-darkibrahim193--tech-black?logo=github)](https://github.com/darkibrahim193-tech)
-[![Facebook](https://img.shields.io/badge/Facebook-DARK%20IBRAHIM-blue?logo=facebook)](https://www.facebook.com/profile.php?id=61580661413217)
 
 ```
 Developer : DARK IBRAHIM
 Title     : Cyber Security Expert & Bug Hunter
 GitHub    : https://github.com/darkibrahim193-tech
-Facebook  : https://www.facebook.com/profile.php?id=61580661413217
 ```
 
 </div>
@@ -166,6 +164,6 @@ for misuse. The vulnerability probes are non-destructive, but unauthorised scann
 
 <div align="center">
 
-Made by **DARK IBRAHIM** - Cyber Security Expert & Bug Hunter - [GitHub](https://github.com/darkibrahim193-tech) - [Facebook](https://www.facebook.com/profile.php?id=61580661413217)
+Made by **DARK IBRAHIM** - Cyber Security Expert & Bug Hunter - [GitHub](https://github.com/darkibrahim193-tech)
 
 </div>
